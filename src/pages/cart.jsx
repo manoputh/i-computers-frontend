@@ -45,7 +45,7 @@ export default function CartPage() {
                               {item.labelledPrice > item.price && (
                                  <div className="flex items-center gap-2">
                                     <span className="text-sm text-red-500 line-through">LKR {item.labelledPrice}</span>
-                                    <span className="text-xs text-red-600 bg-red-50 px-2 py-[2px] rounded-full font-medium">
+                                    <span className="text-xs text-red-600 bg-red-50 px-2 py-0.5 rounded-full font-medium">
                                        Save LKR {(item.labelledPrice - item.price).toFixed(2)}
                                     </span>
                                  </div>
@@ -67,7 +67,7 @@ export default function CartPage() {
                               className="cursor-pointer text-slate-600 hover:text-slate-950"
                               size={30}
                            />
-                           <span className="w-[20px] text-sm text-slate-600 text-center">{item.quantity}</span>
+                           <span className="w-5 text-sm text-slate-600 text-center">{item.quantity}</span>
                            <PiCaretCircleDownFill
                               onClick={() => {
                                  addToCart(item, -1);
