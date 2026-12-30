@@ -16,7 +16,7 @@ export default function AdminOrdersPage() {
                },
             })
             .then((response) => {
-               setOrders(response.data);
+               setOrders(response.data.orders);
                setLoaded(true);
             });
       }
